@@ -85,9 +85,9 @@ Erstelle für jeden Karteninhaber einen Eintrag:
 
 | Name | Karte (letzte 4) | E-Mail |
 |------|-------------------|--------|
-| Matthias Hummler | 5366 | matthias.hummler@jokerit.ch |
-| Ivo Bättig | 5374 | ivo.baettig@jokerit.ch |
-| Yannic Graber | 5000 | yannic.graber@jokerit.ch |
+| Matthias | 5366 | matthias@joker-it.ch |
+| Knut | 5374 | knut@jokerit.ch |
+| Henry | 5000 | henry@jokerit.ch |
 
 > **Hinweis:** Falls ein Karteninhaber beim Extrahieren nicht gefunden wird,
 > erstellt die App automatisch einen neuen Eintrag mit einer Platzhalter-E-Mail.

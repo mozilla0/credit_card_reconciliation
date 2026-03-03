@@ -1,0 +1,15 @@
+[project]
+name = "credit_card_reconciliation"
+version = "1.0.0"
+description = "Verarbeitung von Viseca-Kreditkartenabrechnungen: PDF-Extraktion via Azure OpenAI GPT-4o, Belegkontrolle & automatische Erinnerungen"
+authors = [{name = "Joker IT AG", email = "info@jokerit.ch"}]
+requires-python = ">=3.12"
+dependencies = [
+    "frappe>=16.0.0",
+    "openai>=1.0.0",
+    "pymupdf>=1.23.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
